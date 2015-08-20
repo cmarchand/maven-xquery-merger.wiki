@@ -25,9 +25,9 @@ This plugin takes as input a main xquery request file, and merges into it all im
     </build>
 
 ### Parameters are :
-* `acceptFilter` : a comma-separated list of filters to accept files to merge. Default is '*.xq'
-* `inputSources` : the directory where to look source files in. Default is '${project.basedir}/src/main/xquery'
-* `outputDirectory` : the directory where to put merged files.  Default is '${project.basedir}/target/xquery'
+* `acceptFilter` : a comma-separated list of filters to accept files to merge. Default is `'*.xq'`
+* `inputSources` : the directory where to look source files in. Default is `'${project.basedir}/src/main/xquery'`
+* `outputDirectory` : the directory where to put merged files.  Default is `'${project.basedir}/target/xquery'`
 
 ### Limitations
 This plugin does no namespace-prefixes rewrite. Hence, throw all files, a given prefix must be mapped to one and only one namespace-uri.
